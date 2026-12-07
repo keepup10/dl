@@ -57,3 +57,13 @@ plt.title('Training Loss')
 plt.xlabel('Epochs')
 plt.ylabel('Loss')
 plt.show()
+
+
+
+
+
+n = random.randint(0, 999)
+plt.imshow(x_test[n])
+plt.show()
+predicted_value = model.predict(x_test)
+print("Predicted value:", predicted_value[n].argmax())
