@@ -1,4 +1,4 @@
-# MobileNetV2
+
 ```
 # 1. Import libraries
 import tensorflow as tf
